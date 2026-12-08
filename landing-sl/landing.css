@@ -103,6 +103,7 @@ body{overflow-x:clip}
 .application picture,.application img{display:block;width:100%}
 .application img{height:clamp(190px,22vw,250px);object-fit:cover}
 .application h3{padding:18px 20px 22px;font-size:1.08rem}
+@media(min-width:901px){.application-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}.application{display:flex;flex-direction:column}.application img{height:clamp(240px,27vw,330px)}.application:nth-child(5) img{object-position:center 40%}}
 .process-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;counter-reset:process}
 .process-card{padding:26px;background:var(--panel);border:1px solid var(--line);border-radius:var(--r-l)}
 .process-card::before{counter-increment:process;content:'0' counter(process);display:block;color:var(--acc);font-weight:800;font-size:1.3rem;margin-bottom:26px}
